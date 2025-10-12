@@ -1,0 +1,27 @@
+----------------------------
+Problemática:
+"El usuario quiere saber cuál es el área de un círculo, teniendo el radio."
+----------------------------
+
+----------------------------
+Algoritmo:
+1- Solicitar al usuario que ingrese el área del círculo.
+2- Calcular el área del círculo utilizando la fórumla AREA = Pi x radio^2
+3- Mostrar al usuario el resultado del área.
+----------------------------
+
+----------------------------
+Pseudocódigo:
+
+Inicio
+    # Paso 1: Solicitar al usuario que ingrese el área del círculo.
+    Mostrar mensaje: "Por favor, ingrese el radio del círculo: "
+    Leer el dato ingresado y asignarlo a la variable: radio
+
+    # Paso 2: Calcular el área del círculo utilizando la fórumla AREA = Pi x radio^2
+    Definir y asignar a la variebla area el resultado de Pi x radio^2
+
+    # Paso 3: Mostrar al usuario el resultado del área.
+    Mostrar mensaje: "El área del círculo con radio ", radio, "es ", area
+Fin
+----------------------------
